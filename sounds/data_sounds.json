@@ -1,0 +1,19 @@
+{
+  "entries": [
+    {
+      "title": "Finish Track",
+      "path": "/sounds/sounds/finish.mp3",
+      "duration": 1.03
+    },
+    {
+      "title": "Useraction",
+      "path": "/sounds/sounds/listen.mp3",
+      "duration": 0.82
+    },
+    {
+      "title": "Gradle Build Successful",
+      "path": "/sounds/sounds/notify.mp3",
+      "duration": 1.39
+    }
+  ]
+}

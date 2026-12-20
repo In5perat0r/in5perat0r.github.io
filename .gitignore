@@ -1,3 +1,5 @@
 *.ps1
 *.svg
 own.png
+# Local helper script for generating sounds/data_sounds.json (also covered by *.ps1)
+sounds/generate_data_sounds.ps1
